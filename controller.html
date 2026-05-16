@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cronometro - Controlador</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pirata+One&family=Inter:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="control-page">
+  <main class="control-shell">
+    <section class="panel" aria-label="Controlador do cronometro">
+      <div class="panel-header">
+        <p>Controlador</p>
+        <a id="viewerLink" href="index.html" target="_blank" rel="noreferrer">Abrir visualizador</a>
+      </div>
+
+      <div id="controllerTimer" class="timer preview" aria-live="polite">00:00</div>
+
+      <form id="timeForm" class="time-form">
+        <label>
+          Minutos
+          <input id="minutesInput" type="number" min="0" max="999" value="5" inputmode="numeric">
+        </label>
+        <label>
+          Segundos
+          <input id="secondsInput" type="number" min="0" max="59" value="0" inputmode="numeric">
+        </label>
+        <button type="submit">Definir tempo</button>
+      </form>
+
+      <div class="controls" aria-label="Acoes do cronometro">
+        <button id="startButton" type="button">Iniciar</button>
+        <button id="pauseButton" type="button">Pausar</button>
+        <button id="resetButton" type="button">Resetar</button>
+      </div>
+
+      <label class="room-field">
+        Sala
+        <input id="roomInput" type="text" value="principal" autocomplete="off" spellcheck="false">
+      </label>
+
+      <p id="status" class="status">Carregando sincronizacao...</p>
+    </section>
+  </main>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>

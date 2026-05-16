@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: cronometro-regressivo-obs
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: CONTROL_KEY
+        generateValue: true

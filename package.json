@@ -1,0 +1,13 @@
+{
+  "name": "cronometro-regressivo-obs",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cronometro regressivo com visualizador OBS e controlador remoto.",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js && node --check script.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
